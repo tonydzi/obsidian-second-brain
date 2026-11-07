@@ -271,7 +271,7 @@ _PPR_ALPHA = 0.85     # damping; restart probability 1 - alpha
 _PPR_ITERS = 20       # fixed power iterations
 _PPR_SEED_TOPK = 15   # how many top candidates seed the personalization vector
 _PPR_TOPM = 10        # how many notes by PPR mass vote in the fusion
-_PPR_HEAD = 5         # positions of the current ranking that never move
+_PPR_HEAD = 1         # positions of the current ranking that never move
 _PPR_POOL = _FUSE_DEPTH  # candidates the reorder may draw from
 # Mass below this spreads no further and restarts at the seed, like a note with
 # no outgoing link. Without it the walk reached every note of a 10k-note test
